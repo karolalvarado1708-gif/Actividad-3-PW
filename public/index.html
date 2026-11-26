@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productos</title>
+    <link rel="stylesheet" href="./estilos.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <h1>Productos</h1>
+      <div class="sesion">
+        <span id="sesion-info">Sin sesión</span>
+        <button id="btn-salir" class="boton oculto" type="button">Salir</button>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <section id="panel-login" class="tarjeta">
+        <h2>Iniciar sesión</h2>
+        <form id="form-login" class="formulario">
+          <label>
+            Email
+            <input id="login-email" type="email" autocomplete="username" required />
+          </label>
+          <label>
+            Contraseña
+            <input id="login-password" type="password" autocomplete="current-password" required />
+          </label>
+          <button class="boton" type="submit">Entrar</button>
+        </form>
+        <p id="login-mensaje" class="mensaje" role="status"></p>
+      </section>
+
+      <section class="tarjeta">
+        <h2>Lista de productos</h2>
+
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th class="numero">Precio</th>
+              <th class="numero">Stock</th>
+              <th class="col-acciones">Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpo-productos">
+            <tr>
+              <td colspan="5" class="vacio">Cargando productos...</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="barra-botones">
+          <button id="btn-agregar" class="boton" type="button">Agregar producto</button>
+          <button id="btn-recargar" class="boton boton-secundario" type="button">Recargar</button>
+        </div>
+        <p id="tabla-mensaje" class="mensaje" role="status"></p>
+      </section>
+
+      <section id="panel-formulario" class="tarjeta oculto">
+        <h2 id="titulo-formulario">Agregar producto</h2>
+        <form id="form-producto" class="formulario">
+          <label>
+            Nombre
+            <input id="producto-nombre" type="text" required />
+          </label>
+          <label>
+            Precio
+            <input id="producto-precio" type="number" min="0" step="0.01" required />
+          </label>
+          <label>
+            Stock
+            <input id="producto-stock" type="number" min="0" step="1" value="0" required />
+          </label>
+          <div class="barra-botones">
+            <button id="btn-guardar" class="boton" type="submit">Guardar producto</button>
+            <button id="btn-cancelar" class="boton boton-secundario" type="button">Cancelar</button>
+          </div>
+        </form>
+        <p id="producto-mensaje" class="mensaje" role="status"></p>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
