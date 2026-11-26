@@ -1,9 +1,10 @@
+-- Active: 1789764672141@@127.0.0.1@3306@tienda_api
 -- SQLBook: Code
--- Active: 1789764672141@@127.0.0.1@3306@tienda
-CREATE DATABASE IF NOT EXISTS tienda_api;
-USE tienda_api;
+-- Active:
+CREATE DATABASE tienda;
+USE tienda;
 
-CREATE TABLE IF NOT EXISTS productos (
+CREATE TABLE productos (
   id INT AUTO_INCREMENT PRIMARY KEY,
   nombre VARCHAR(100) NOT NULL,
   precio DECIMAL(10,2) NOT NULL,
@@ -13,4 +14,9 @@ CREATE TABLE IF NOT EXISTS productos (
 INSERT INTO productos (nombre, precio, stock)
 VALUES ('Teclado', 80000, 10), ('Mouse', 35000, 25);
 
-SELECT * FROM tienda_api.productos;
+CREATE TABLE usuarios (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  email VARCHAR(100) NOT NULL UNIQUE,
+  password VARCHAR(100) NOT NULL,
+  rol VARCHAR(20) NOT NULL DEFAULT 'usuario'
+);
