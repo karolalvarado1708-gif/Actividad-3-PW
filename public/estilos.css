@@ -14,7 +14,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 1rem 1.5rem;
-  background: #1f3a5f;
+  background: #ca24b1;
   color: #fff;
 }
 
@@ -68,14 +68,14 @@ input {
 }
 
 input:focus {
-  outline: 2px solid #1f3a5f;
+  outline: 2px solid #5f1f57;
 }
 
 .boton {
   padding: 0.5rem 1rem;
-  border: 1px solid #1f3a5f;
+  border: 1px solid #5f1f51;
   border-radius: 4px;
-  background: #1f3a5f;
+  background: #5d1f5f;
   color: #fff;
   font-size: 0.95rem;
   cursor: pointer;
