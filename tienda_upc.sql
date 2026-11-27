@@ -1,8 +1,7 @@
--- Active: 1789764672141@@127.0.0.1@3306@tienda_api
 -- SQLBook: Code
--- Active:
-CREATE DATABASE tienda;
-USE tienda;
+-- Active: 1789764672141@@127.0.0.1@3306@tienda_upc
+CREATE DATABASE tienda_upc;
+USE tienda_upc;
 
 CREATE TABLE productos (
   id INT AUTO_INCREMENT PRIMARY KEY,
